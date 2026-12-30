@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Abhishek K - student and aspiring web developer portfolio">
+<title>Abhishek K | Classic Minimal Portfolio</title>
+<style>
+:root{--cream:#f7f6f0;--white:#fffefa;--ink:#26332b;--muted:#72786e;--brown:#8b6548;--brown-light:#e9dfd3;--green:#526b55;--green-dark:#344a38;--line:#e5e1d8}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink);line-height:1.7}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}.container{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(247,246,240,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-size:1.35rem;font-weight:bold;letter-spacing:.08em;color:var(--green-dark)}.brand span{color:var(--brown)}.nav-links{display:flex;align-items:center;gap:25px;list-style:none;font: .83rem Arial,sans-serif;letter-spacing:.04em}.nav-links a{color:#5f685f}.nav-links a:hover{color:var(--brown)}.menu-btn{display:none;background:none;border:1px solid var(--line);padding:8px 12px;color:var(--ink)}
+.hero{padding:90px 0 100px}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:70px}.kicker{font:bold .72rem Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--brown)}h1{font-size:clamp(3rem,6.4vw,5.7rem);line-height:1.04;font-weight:normal;margin:18px 0 22px;letter-spacing:-.045em}h1 em,.section-head h2 em{font-style:italic;color:var(--green)}.hero-copy{font:1rem/1.9 Arial,sans-serif;color:var(--muted);max-width:540px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:12px 22px;background:var(--green);color:white;font:.78rem Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--green);transition:.25s;cursor:pointer}.btn:hover{background:var(--green-dark);transform:translateY(-2px)}.btn.secondary{background:transparent;color:var(--green);border-color:#b9c1b5}.hero-visual{position:relative;max-width:440px;margin-left:auto}.hero-photo{width:100%;height:520px;object-fit:cover;background:#e8e2d8;border-radius:48% 48% 4px 4px}.photo-caption{position:absolute;bottom:18px;left:-35px;background:var(--white);padding:15px 22px;color:var(--brown);font-style:italic;box-shadow:0 10px 30px #3c342015}
+.section{padding:88px 0}.section.white{background:var(--white)}.section-head{margin-bottom:38px}.section-head .kicker{margin-bottom:8px}.section-head h2{font-size:clamp(2.1rem,4vw,3.2rem);font-weight:normal;line-height:1.15}.section-head p{font:.95rem/1.8 Arial,sans-serif;color:var(--muted);max-width:650px;margin-top:12px}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:center}.about-art{min-height:340px;background:linear-gradient(145deg,#e9dfd3,#d8dfd1);display:grid;place-items:center;padding:35px}.initials{width:190px;height:190px;border:1px solid #8b654899;border-radius:50%;display:grid;place-items:center;font-size:4rem;font-style:italic;color:var(--green-dark)}.about-text p{font:.98rem/2 Arial,sans-serif;color:var(--muted);margin-bottom:14px}.details{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}.detail{border-top:1px solid var(--line);padding-top:10px;font:.85rem Arial,sans-serif;color:var(--muted)}.detail strong{display:block;color:var(--green-dark);font-family:Georgia,serif;font-size:1rem;margin-bottom:3px}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill{background:var(--white);border:1px solid var(--line);padding:25px;min-height:150px;transition:.25s}.skill:hover{border-color:#9aa991;transform:translateY(-4px)}.skill-num{font:.7rem Arial,sans-serif;color:var(--brown);letter-spacing:.12em}.skill h3{font-size:1.3rem;font-weight:normal;margin:13px 0 5px;color:var(--green-dark)}.skill p{font:.85rem/1.7 Arial,sans-serif;color:var(--muted)}
+.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.project{background:var(--cream);border:1px solid var(--line);display:flex;flex-direction:column}.project-top{height:150px;background:linear-gradient(135deg,#d8dfd1,#e9dfd3);display:grid;place-items:center;color:var(--green-dark);font-size:2.5rem}.project-body{padding:23px;display:flex;flex-direction:column;flex:1}.project-type{font:.68rem Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--brown)}.project h3{font-size:1.35rem;font-weight:normal;margin:9px 0}.project p{font:.86rem/1.8 Arial,sans-serif;color:var(--muted);margin-bottom:20px}.project .btn{align-self:flex-start;margin-top:auto}.education-list{border-left:1px solid #b9c1b5;margin-left:8px;padding-left:28px}.edu-item{position:relative;padding:0 0 28px}.edu-item:before{content:'';position:absolute;left:-34px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--brown)}.edu-item h3{font-size:1.25rem;font-weight:normal;color:var(--green-dark)}.edu-item p{font:.9rem/1.8 Arial,sans-serif;color:var(--muted)}.certificate{background:var(--brown-light);padding:35px;text-align:center;border:1px solid #d8cabb}.certificate .medal{font-size:2rem}.certificate h3{font-size:1.4rem;font-weight:normal;margin:8px}.certificate p{font:.9rem Arial,sans-serif;color:#71685e}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px}.contact-note{background:var(--green-dark);color:#fff;padding:30px}.contact-note h3{font-size:1.7rem;font-weight:normal;margin-bottom:12px}.contact-note p{font:.9rem/1.9 Arial,sans-serif;color:#d8dfd1}.social-link{display:inline-block;margin-top:20px;border-bottom:1px solid #c6d0bf;padding-bottom:4px;color:#fff;font:.8rem Arial,sans-serif}.contact-form{display:grid;gap:13px}.contact-form input,.contact-form textarea{width:100%;padding:14px 15px;border:1px solid var(--line);background:var(--white);font:.9rem Arial,sans-serif;color:var(--ink)}.contact-form input:focus,.contact-form textarea:focus{outline:1px solid var(--green)}.contact-form textarea{min-height:135px;resize:vertical}.contact-form .btn{justify-self:start}.form-hint{font:.75rem/1.6 Arial,sans-serif;color:var(--muted)}footer{background:#28362d;color:#e8e9df;padding:25px 0;text-align:center;font:.8rem Arial,sans-serif}footer span{color:#d6bd8a}
+@media(max-width:800px){.menu-btn{display:block}.nav-links{display:none;position:absolute;top:76px;left:0;right:0;background:var(--cream);padding:20px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.hero{padding:60px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:35px}.hero-visual{margin:0 auto;width:min(390px,100%)}.hero-photo{height:420px}.photo-caption{left:-10px}.skills-grid,.projects-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.skills-grid,.projects-grid,.details{grid-template-columns:1fr}.hero-photo{height:360px}h1{font-size:3rem}.section{padding:65px 0}.about-art{min-height:240px}.initials{width:145px;height:145px;font-size:3rem}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+  <a class="brand" href="#home">ABHISHEK <span>K.</span></a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-label="Open navigation">Menu</button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">HOME</a></li><li><a href="#about">ABOUT</a></li><li><a href="#skills">SKILLS</a></li><li><a href="#projects">PROJECTS</a></li><li><a href="#education">EDUCATION</a></li><li><a href="#contact">CONTACT</a></li>
+  </ul>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="container hero-grid"><div>
+  <div class="kicker">Student · Creative Learner · Kerala, India</div>
+  <h1>Hello, I'm<br><em>Abhishek K.</em></h1>
+  <p class="hero-copy">An aspiring web developer with a passion for computers, technology and thoughtful website design. I enjoy learning new skills and turning ideas into simple digital experiences.</p>
+  <div class="actions"><a class="btn" href="#projects">Explore my work</a><a class="btn secondary" href="#contact">Get in touch</a></div>
+</div><div class="hero-visual">
+  <!-- Keep Photo from ABHISHEK.jpg in the same folder as this HTML file. -->
+  <img class="hero-photo" src="ABHISHEK.jpg" alt="Portrait of Abhishek K" onerror="this.style.background='linear-gradient(145deg,#d8dfd1,#e9dfd3)';this.alt='Place Photo from ABHISHEK.jpg beside index.html';">
+  <div class="photo-caption">A little about me.</div>
+</div></div></section>
+<section class="section white" id="about"><div class="container">
+  <div class="section-head"><div class="kicker">A short introduction</div><h2>About <em>Me</em></h2></div>
+  <div class="about-grid"><div class="about-art"><div class="initials">AK</div></div><div class="about-text">
+    <p>Hello! I'm Abhishek K, from Kerala, India. I am interested in computers, web designing and technology. I enjoy exploring how websites work and practising what I learn through small projects.</p>
+    <p>I am building my knowledge in HTML, CSS, JavaScript and computer applications. My aim is to keep learning, improve my skills and create useful, attractive websites.</p>
+    <div class="details"><div class="detail"><strong>My focus</strong>Web development</div><div class="detail"><strong>My location</strong>Kerala, India</div><div class="detail"><strong>My course</strong>ITI – COPA</div><div class="detail"><strong>My interest</strong>Technology & design</div></div>
+  </div></div>
+</div></section>
+<section class="section" id="skills"><div class="container">
+  <div class="section-head"><div class="kicker">What I am learning</div><h2>Skills & <em>Interests</em></h2><p>A selection of the skills I am developing through learning and practice.</p></div>
+  <div class="skills-grid">
+    <article class="skill"><div class="skill-num">01 / WEB</div><h3>HTML5</h3><p>Creating clear and structured web pages.</p></article>
+    <article class="skill"><div class="skill-num">02 / WEB</div><h3>CSS3</h3><p>Styling layouts, colours and responsive pages.</p></article>
+    <article class="skill"><div class="skill-num">03 / WEB</div><h3>JavaScript</h3><p>Learning to make websites interactive.</p></article>
+    <article class="skill"><div class="skill-num">04 / OFFICE</div><h3>MS Office</h3><p>Working with Word, Excel and PowerPoint.</p></article>
+    <article class="skill"><div class="skill-num">05 / COMPUTER</div><h3>Computer Basics</h3><p>Understanding computer fundamentals and applications.</p></article>
+    <article class="skill"><div class="skill-num">06 / DESIGN</div><h3>Web Designing</h3><p>Practising clean and user-friendly website design.</p></article>
+  </div>
+</div></section>
+<section class="section white" id="projects"><div class="container">
+  <div class="section-head"><div class="kicker">Selected work</div><h2>Projects & <em>Practice</em></h2><p>Some of my learning projects. Visit the live websites using the links below.</p></div>
+  <div class="projects-grid">
+    <article class="project"><div class="project-top">⌂</div><div class="project-body"><div class="project-type">Website project</div><h3>ITI Kodom Belur</h3><p>A website project created to present ITI-related information and activities.</p><a class="btn" href="https://abhishekitikbc.github.io/ITIKodomBelur/" target="_blank" rel="noopener noreferrer">Visit website ↗</a></div></article>
+    <article class="project"><div class="project-top">✦</div><div class="project-body"><div class="project-type">Web design</div><h3>Login Page</h3><p>A login page project for practising page structure, forms and styling.</p><a class="btn" href="https://abhishekitikbc.github.io/login-page/" target="_blank" rel="noopener noreferrer">View project ↗</a></div></article>
+    <article class="project"><div class="project-top">⌘</div><div class="project-body"><div class="project-type">Learning project</div><h3>Computer – An Introduction</h3><p>A learning project about computers and their basic concepts. Add its published link when available.</p><a class="btn" href="COMPUTER- AN INTRODUCTION.pptx" target="_blank" rel="noopener noreferrer">Ask about it ↗</a></div></article>
+  </div>
+</div></section>
+<section class="section" id="education"><div class="container"><div class="section-head"><div class="kicker">My learning journey</div><h2>Education & <em>Training</em></h2></div>
+  <div class="education-list"><div class="edu-item"><h3>ITI – COPA</h3><p>Computer Operator and Programming Assistant. Add your institute name, study period and current status here.</p></div><div class="edu-item"><h3>Previous Education</h3><p>Add your school name, qualification and year here.</p></div></div>
+</div></section>
+<section class="section white" id="certificates"><div class="container"><div class="section-head"><div class="kicker">Milestones</div><h2>Certificates & <em>Achievements</em></h2></div>
+  <div class="certificate"><div class="medal">✧</div><h3>My Certificates</h3><p>Add your certificate images, course names and achievements here when ready.</p></div>
+</div></section>
+<section class="section" id="contact"><div class="container"><div class="section-head"><div class="kicker">Say hello</div><h2>Let's <em>Connect</em></h2><p>Have a question or want to talk about a project? Send me a message.</p></div>
+  <div class="contact-grid"><div class="contact-note"><h3>Get in touch</h3><p>Thank you for visiting my portfolio. I am always interested in learning, sharing ideas and connecting with others.</p><a class="social-link" href="https://github.com/abhishekitikbc" target="_blank" rel="noopener noreferrer">Visit my GitHub ↗</a></div>
+  <form class="contact-form" id="contactForm"><input type="text" id="visitorName" placeholder="Your name" aria-label="Your name" required><input type="email" id="visitorEmail" placeholder="Your email address" aria-label="Your email address" required><textarea id="visitorMessage" placeholder="Write your message..." aria-label="Your message" required></textarea><button class="btn" type="submit">Prepare email</button><p class="form-hint">Replace YOUR_EMAIL@example.com in the JavaScript with your email address. The form opens your email app; it does not send messages directly from the website.</p></form>
+  </div>
+</div></section>
+</main>
+<footer><div class="container">© <span id="year"></span> Abhishek K. Crafted with care.</div></footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+menuBtn.addEventListener('click', () => {
+  const isOpen = navLinks.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', String(isOpen));
+});
+navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  navLinks.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false');
+}));
+document.getElementById('contactForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+  const myEmail = 'YOUR_EMAIL@example.com'; // Replace with your real email address.
+  if (myEmail === 'YOUR_EMAIL@example.com') { alert('Please replace YOUR_EMAIL@example.com in the JavaScript with your email address.'); return; }
+  const name = document.getElementById('visitorName').value.trim();
+  const email = document.getElementById('visitorEmail').value.trim();
+  const message = document.getElementById('visitorMessage').value.trim();
+  const subject = encodeURIComponent('Portfolio message from ' + name);
+  const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
+  window.location.href = 'mailto:' + myEmail + '?subject=' + subject + '&body=' + body;
+});
+</script>
+</body>
+</html>
